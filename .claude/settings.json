@@ -1,0 +1,15 @@
+{
+    "permissions": {
+        "blockReadsOutsideWorkingDirectories": true,
+        "blockWritesOutsideWorkingDirectories": true,
+        "additionalDirectories": [
+            "~/.arduino15"
+        ],
+        "allow": [
+            "Edit(~/.claude/projects/*/memory/**)"
+        ],
+        "deny": [
+            "Edit(~/.arduino15/**)"
+        ]
+    }
+}
