@@ -1,0 +1,4 @@
+[tools]
+gh = "2.106.0"
+arduino-cli = "1.6.0"
+"github:google/googletest" = "1.18.0"
